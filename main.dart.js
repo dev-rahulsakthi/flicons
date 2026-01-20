@@ -73865,7 +73865,7 @@ ao(){return new A.Ah()}}
 A.Ah.prototype={
 agK(){this.ar(new A.acv(this))},
 P(a){var s=null,r=A.o2(B.T,s,s).NH(B.rB),q=A.o2(B.Z,s,s).NH(B.rB),p=this.d,o=p?B.xF:B.P8
-return new A.w_(new A.vm(p,this.gagJ(),s),"Icon Grid Demo",r,q,o,!1,s)}}
+return new A.w_(new A.vm(p,this.gagJ(),s),"Flutter Icons",r,q,o,!1,s)}}
 A.acv.prototype={
 $0(){var s=this.a
 s.d=!s.d},
